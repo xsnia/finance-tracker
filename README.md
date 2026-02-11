@@ -22,7 +22,7 @@
 
 ## 🛠 Установка и запуск
 
-**1. Клонируйте репозиторий**
+**Клонируйте репозиторий**
 ```bash
 git clone https://github.com/ВАШ_ЛОГИН/finance-tracker.git
 cd finance-tracker
